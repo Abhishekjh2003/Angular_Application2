@@ -52,3 +52,50 @@
     width:500px;
     border-radius:10px;
 }
+.features{
+    padding:70px;
+    background:#ffffff;
+}
+
+.features h2{
+    text-align:center;
+    color:#1e3a8a;
+    margin-bottom:40px;
+}
+
+.feature-container{
+    display:flex;
+    justify-content:center;
+    gap:25px;
+    flex-wrap:wrap;
+}
+
+.feature-card{
+    width:250px;
+    padding:25px;
+    border-radius:10px;
+    box-shadow:0 5px 12px rgba(0,0,0,.15);
+    transition:.3s;
+    background:white;
+}
+
+.feature-card:hover{
+    transform:translateY(-10px);
+}
+
+.feature-card h3{
+    color:#1e3a8a;
+    margin-bottom:15px;
+}
+.stats{
+    display:flex;
+    justify-content:space-around;
+    padding:60px;
+    background:#1e3a8a;
+    color:white;
+    text-align:center;
+}
+
+.stats h1{
+    font-size:40px;
+}
