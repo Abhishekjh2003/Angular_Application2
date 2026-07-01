@@ -1,0 +1,44 @@
+.contact{
+    padding: 60px 80px;
+    background: white;
+    text-align: center;
+}
+
+.contact h1{
+    color: #1e3a8a;
+    margin-bottom: 30px;
+}
+
+form{
+    width: 450px;
+    margin: auto;
+    display: flex;
+    flex-direction: column;
+}
+
+input,
+textarea{
+    margin-bottom: 20px;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 16px;
+}
+
+textarea{
+    height: 120px;
+    resize: none;
+}
+
+button{
+    background: #1e3a8a;
+    color: white;
+    padding: 12px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+button:hover{
+    background: #15306d;
+}
